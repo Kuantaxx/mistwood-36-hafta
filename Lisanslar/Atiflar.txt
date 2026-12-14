@@ -1,0 +1,16 @@
+MISTWOOD • School Life
+Godot Engine 4.8 stable — https://godotengine.org/license/ — Motor/LICENSE.txt ve COPYRIGHT.txt
+İngilizce sesler — Kokoro-82M, Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M — Apache-2.0.txt
+Üretim aracı — kokoro-onnx, MIT, https://github.com/thewh1teagle/kokoro-onnx — paket yalnızca üretilmiş sesleri içerir.
+Mac konuşma tanıma — Apple Speech, yerel İngilizce dikte modeli.
+Eğitim programı — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/716
+Yapay zekâ kullanım notu — OpenAI ChatGPT / Codex oyun tasarımı, görev ve diyalog taslakları, kod, sahne üretimi, test otomasyonu ve belge hazırlığında kullanıldı. Kokoro İngilizce replikleri seslendirdi. Görüntüler Godot test oturumundan alınmıştır. Rapor örneği yapay test verisidir.
+EK-4 hazırlarken diğer araçları, kendi özgün pedagojik katkınızı, yaptığınız doğrulamaları ve düzenlemeleri fiilen gerçekleştiği şekliyle belirtin. Öğrenci uygulaması yapılmadan öğrenme etkisi iddiasında bulunmayın.
+İkinci ünite • MEB, 5. sınıf İngilizce Classroom Life — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/718
+Üçüncü ünite • MEB, 5. sınıf İngilizce Personal Life — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/724
+Dördüncü ünite • MEB, 5. sınıf İngilizce Family Life — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/729
+Beşinci ünite • MEB, 5. sınıf İngilizce Life in the Neighbourhood & City — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/736
+Altıncı ünite • MEB, 5. sınıf İngilizce Life in the World — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/740
+Yedinci ünite • MEB, 5. sınıf İngilizce Life in Nature — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/747
+Sekizinci ünite • MEB, 5. sınıf İngilizce Life in the Universe & Future — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/750
+36 haftalık oyun planı • MEB, 5. sınıf İngilizce, sekiz tema — https://tymm.meb.gov.tr/ogretim-programlari/ingilizce-dersi-temel-egitim/6
