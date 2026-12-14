@@ -14,3 +14,5 @@ Altıncı ünite • MEB, 5. sınıf İngilizce Life in the World — https://ty
 Yedinci ünite • MEB, 5. sınıf İngilizce Life in Nature — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/747
 Sekizinci ünite • MEB, 5. sınıf İngilizce Life in the Universe & Future — https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/750
 36 haftalık oyun planı • MEB, 5. sınıf İngilizce, sekiz tema — https://tymm.meb.gov.tr/ogretim-programlari/ingilizce-dersi-temel-egitim/6
+
+Three.js (MIT) — Hilal, yıldız ve yuvarlatılmış modellerin çevrimdışı geometri üretiminde kullanıldı. Web sürümü Godot WebGL 2 ile çizilir.
